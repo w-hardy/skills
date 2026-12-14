@@ -9,8 +9,8 @@ brainstorming, planning, TDD, systematic debugging, code review, and skill autho
 | | |
 | --- | --- |
 | Upstream | https://github.com/obra/superpowers |
-| Upstream version | 6.3.0 |
-| Vendored commit | `b36e0829c6d0140e93cfef2ca599b1b07d4a7797` (2026-08-12) |
+| Upstream version | 7.1.0 |
+| Vendored commit | `522986dabe61efd8bee711a6ffe30df679cf6195` (2026-12-11) |
 | Licence | MIT — see [LICENSE](./LICENSE), Copyright (c) 2025 Jesse Vincent |
 
 The 14 skill directories here are copied **verbatim** from upstream `skills/`, so
