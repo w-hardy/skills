@@ -136,7 +136,8 @@
         "./biostatistics/clinical-prediction-models",
         "./biostatistics/continuous-predictors-splines",
         "./biostatistics/penalised-regression",
-        "./biostatistics/tripod-ai-reporting"
+        "./biostatistics/tripod-ai-reporting",
+        "./biostatistics/trial-data-disclosure"
       ]
     },
     {
