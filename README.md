@@ -104,6 +104,7 @@ Applied biostatistics for clinical research in R — estimation, causal question
 - **[continuous-predictors-splines](./biostatistics/continuous-predictors-splines/)** - Model continuous predictors with restricted cubic splines and fractional polynomials, covering knot placement, testing and reporting non-linearity, and the case against categorising
 - **[penalised-regression](./biostatistics/penalised-regression/)** - Fit and interpret ridge, LASSO, and elastic net with glmnet, covering lambda selection, regularisation paths, standardisation, and when penalisation actually helps
 - **[tripod-ai-reporting](./biostatistics/tripod-ai-reporting/)** - Apply the TRIPOD+AI reporting statement and PROBAST+AI risk-of-bias appraisal to prediction model studies, for manuscript drafting, checklist completion, and systematic review
+- **[trial-data-disclosure](./biostatistics/trial-data-disclosure/)** - Keep participant-level data out of a session and its repository and show only aggregates that pass the project's own small-number rule, read from its disclosure file; refuses where a project has none
 
 ### Clinical Machine Learning
 
